@@ -19,4 +19,5 @@ University students, teaching assistants, and instructors.
 * Faster access to current lectures from any device.
 * Less file loss and fewer duplicate copies before exams.
 * Easier reuse of organized materials in future semesters.
+* Better exam readiness with one reliable reference source.
 *
