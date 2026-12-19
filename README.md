@@ -20,4 +20,7 @@ University students, teaching assistants, and instructors.
 * Less file loss and fewer duplicate copies before exams.
 * Easier reuse of organized materials in future semesters.
 * Better exam readiness with one reliable reference source.
-*
+
+##Team Reflection
+
+Through this project, we learned how to use GitHub to organize tasks and collaborate as a team. We practiced creating branches, making commits, opening pull requests, and reviewing changes. Working together helped us improve our teamwork and understand version control.
